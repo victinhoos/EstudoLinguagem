@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #ffffff;
+}
+/* CABEÇALHO */
+header {
+  background-color: #0049d9;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.nav-container-esquerdo h1{
+  font-size: 26px; 
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  align-items: center; 
+}
+
+
+.nav-menu a {
+  align-items: center; 
+  font-size: 19px;
+  font-weight: normal;
+  text-decoration: none; 
+  color: #ffffff; 
+
+}
+
+.link-com-icone {
+  display: flex;
+  align-items: center; 
+}
+.nav-icone-img {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  filter: brightness(0) invert(1);
+  transition: filter 0.2s ease;
+}
+
+.link-com-icone:hover .nav-icone-img {
+  filter: brightness(0.8) invert(1);
+}
+
+/* CATEGORIA */
+.categoria {
+  margin: 50px;
+}
+.titulo-categoria h1 {
+  font-weight: bold;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 25px;
+}
+.titulo-categoria h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120%; 
+  height: 4px; 
+  background-color: #303030;
+}
+
+
+/* PILHA */
+.pilha{
+    display: flex;
+    gap: 50px;
+}
+/* CARTÃO*/
+/* CARTÃO */
+.cartao {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  width: 200px;
+  box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Parte de cima */
+.cartao-cima {
+  position: relative;
+  display: inline-block;
+}
+.cartao-cima a{
+  text-decoration: none;
+  color: black;
+}
+
+
+.cartao-cima img {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+  display: block;
+}
+
+
+.cartao h2 {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* --- BOTÕES ABAIXO --- */
+.cartao-baixo {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  margin-top: 10px;
+}
+
+.cartao-baixo-visivel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+.cartao-baixo-invisivel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  z-index: 1;
+}
+
+.cartao-baixo:hover .cartao-baixo-visivel {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cartao-baixo:hover .cartao-baixo-invisivel {
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 3;
+}
+
+.botton {
+  background-color: rgb(180, 180, 180);
+  border: none;
+  border-radius: 4px;
+  padding: 4px;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.botton img {
+  width: 20px;
+  height: 20px;
+}
+
+.botton:hover {
+  transform: scale(1.1);
+}

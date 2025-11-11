@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="media/styles/index.css">
+</head>
+<body>
+    <header>
+<nav>
+  <div class="nav-container-esquerdo">
+    <h1>Welcome, Username</h1>
+  </div>
+
+  <div class="nav-container-direito">
+    <ul class="nav-menu">
+      <li class="icone-nav">
+        <a href="#" class="link-com-icone">
+          <img src="media/icones/lista-de-membros.svg" alt="Sobre" class="nav-icone-img">
+          Sobre
+        </a>
+      </li>
+
+      <li class="icone-nav">
+        <a href="#" class="link-com-icone">
+          <img src="media/icones/mais.svg" alt="Adicionar" class="nav-icone-img">
+          Adicionar
+        </a>
+      </li>
+
+      <li class="icone-nav">
+        <a href="#" class="link-com-icone">
+          <img src="media/icones/buscar.svg" alt="Configuração" class="nav-icone-img">
+          Configuração
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+    </header>
+
+    <main>
+        <section class="categoria"> 
+            <div class="titulo-categoria">
+                <h1>Categoria</h1>
+            </div>
+            <div class="pilha">
+                
+                <div class="cartao">
+                    <div class="cartao-cima"> 
+                        <a href="#" id="cartao-link">
+                            <img class="capa" src="https://png.pngtree.com/thumb_back/fh260/background/20240522/pngtree-abstract-cloudy-background-beautiful-natural-streaks-of-sky-and-clouds-red-image_15684333.jpg" alt="teste"/>
+                            <h2>Comida</h2>
+                            <!-- Substituímos o SVG por uma imagem -->
+                        </a> </div>
+                    <div class="cartao-baixo">
+                        <div class="cartao-baixo-visivel">
+                            <button type="button" class="botton">
+                                <img src="media/icones/lapis.svg" alt="editar">
+                            </button>
+                        </div>
+                        <div class="cartao-baixo-invisivel">
+                            <button type="button" class="botton">
+                                <img src="media/icones/mais.svg" alt="lixo">
+                            </button>
+                            <button type="button" class="botton">
+                                <img src="media/icones/lixo.svg" alt="lixo">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+
+            </div> </section> </main>
+</body>
+<script> 
+document.addEventListener('DOMContentLoaded', (event) => {
+    const botoes = document.querySelectorAll('.botton');
+    botoes.forEach(botao => {
+        botao.addEventListener('click', () => {
+            const img = botao.querySelector('img');
+            const acao = img.alt;
+            alert(`Você clicou no botão: ${acao}`);
+        });
+    });
+
+});</script>
+
+</html>
